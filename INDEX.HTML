@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BeautyGlow - Beauty Products</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #fff5f8;
+            color: #333;
+        }
+
+        header {
+            background: #ff4d88;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            height: 90vh;
+            background: linear-gradient(rgba(255,77,136,0.5), rgba(255,77,136,0.5)),
+                        url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9') no-repeat center center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin: 15px 0;
+        }
+
+        .btn {
+            padding: 10px 25px;
+            background: white;
+            color: #ff4d88;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            border-radius: 25px;
+        }
+
+        .btn:hover {
+            background: #ffe6f0;
+        }
+
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .products {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            margin: 15px 0 10px;
+        }
+
+        .card p {
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .testimonial {
+            background: #ff4d88;
+            color: white;
+            padding: 40px 20px;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        @media(max-width: 768px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+            .products {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>BeautyGlow</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Enhance Your Natural Beauty</h1>
+        <p>Discover premium skincare & makeup products</p>
+        <button class="btn">Shop Now</button>
+    </div>
+</section>
+
+<section id="products">
+    <h2>Featured Products</h2>
+    <br>
+    <div class="products">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348" alt="Lipstick">
+            <h3>Luxury Lipstick</h3>
+            <p>Long-lasting matte finish with vibrant colors.</p>
+            <button class="btn">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1585386959984-a41552231658" alt="Foundation">
+            <h3>Silk Foundation</h3>
+            <p>Flawless coverage for all skin types.</p>
+            <button class="btn">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600180758895-5c1d9f4b3f6f" alt="Skincare Cream">
+            <h3>Glow Cream</h3>
+            <p>Hydrating formula for radiant skin.</p>
+            <button class="btn">Buy Now</button>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <br>
+    <p>
+        At BeautyGlow, we believe beauty comes from confidence. 
+        Our products are crafted with high-quality ingredients 
+        to give your skin the care it deserves.
+    </p>
+</section>
+
+<section class="testimonial">
+    <h2>What Our Customers Say</h2>
+    <br>
+    <p>"Absolutely love the Glow Cream! My skin feels amazing." – Sarah</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <br>
+    <p>Email: support@beautyglow.com</p>
+    <p>Phone: +123 456 7890</p>
+</section>
+
+<footer>
+    <p>© 2026 BeautyGlow | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
